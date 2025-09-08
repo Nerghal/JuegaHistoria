@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Scanner;
 
-
+//
 // Clase principal para jugar la historia
 public class JugarHistoria {
     public static void main(String[] args) {
