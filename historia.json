@@ -1,0 +1,97 @@
+{
+"historia": {
+    "titulo": "La cueva olvidada",
+    "capitulos": [
+      {
+        "id": 1,
+        "titulo": "La entrada a la cueva",
+        "texto": "Te encuentras frente a la entrada de una cueva oscura y misteriosa. Un frío aire cargado de polvo y humedad emana de su interior, prometiendo tesoros y peligros por igual. ¿Qué haces?",
+        "opciones": [
+          {
+            "texto": "Entrar en la cueva",
+            "siguienteId": 2
+          },
+          {
+            "texto": "Rodear la cueva en busca de un camino alternativo",
+            "siguienteId": 3
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "titulo": "El crujido de la oscuridad",
+        "texto": "Te adentras en el húmedo y frío pasillo. La luz de tu antorcha lucha por iluminar el camino. De repente, el sonido de huesos crujiendo te hace detenerte en seco. Un esqueleto animado se mueve en las sombras. ¿Cómo reaccionas?",
+        "opciones": [
+          {
+            "texto": "Atacar al esqueleto",
+            "siguienteId": 5
+          },
+          {
+            "texto": "Escabullirte en silencio",
+            "siguienteId": 6
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "titulo": "El bosque denso",
+        "texto": "Decides rodear la cueva, pero el bosque se vuelve cada vez más denso. Las ramas espinosas se enganchan en tu ropa y el musgo resbaladizo dificulta el avance. Después de un rato, te das cuenta de que te has perdido. ¿Qué camino tomas?",
+        "opciones": [
+          {
+            "texto": "Intentar regresar a la cueva",
+            "siguienteId": 1
+          },
+          {
+            "texto": "Buscar un río para seguir su cauce",
+            "siguienteId": 7
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "titulo": "El cofre olvidado",
+        "texto": "Logras evadir al esqueleto y sigues el camino. Al final del pasillo, descubres un cofre de madera cubierto de telarañas. Dentro, hay un mapa de un tesoro más grande. ¡Has tenido suerte! Este es el final de tu aventura por ahora.",
+        "opciones": []
+      },
+      {
+        "id": 5,
+        "titulo": "El enfrentamiento",
+        "texto": "Te lanzas contra el esqueleto con tu espada. Después de una breve batalla, el esqueleto se desmorona en un montón de huesos. La victoria es tuya, pero el ruido ha atraído la atención de algo más en la cueva. ¿Qué haces?",
+        "opciones": [
+          {
+            "texto": "Correr hacia un pasillo lateral",
+            "siguienteId": 8
+          },
+          {
+            "texto": "Esperar con la espada lista",
+            "siguienteId": 9
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "titulo": "El sigilo",
+        "texto": "Con pasos cuidadosos, te escabulles sin hacer ruido. El esqueleto no te detecta, y puedes avanzar por el túnel principal sin problemas. Al final del camino, encuentras un cofre de madera cubierto de telarañas. Dentro, hay un mapa de un tesoro más grande. ¡Has tenido suerte!",
+        "opciones": []
+      },
+      {
+        "id": 7,
+        "titulo": "El río del dragón",
+        "texto": "Sigues el río, que te lleva a un valle oculto. En el centro, ves un dragón durmiendo sobre una montaña de oro. No puedes acercarte. Has encontrado el tesoro definitivo, pero no puedes reclamarlo.",
+        "opciones": []
+      },
+      {
+        "id": 8,
+        "titulo": "Una trampa oculta",
+        "texto": "Te apresuras por un pasillo lateral. No te das cuenta de la trampa en el suelo. Unas lanzas bajan del techo y terminan tu aventura antes de tiempo.",
+        "opciones": []
+      },
+      {
+        "id": 9,
+        "titulo": "El guardián",
+        "texto": "Te preparas para el combate. De las sombras emerge un imponente gólem de piedra, con ojos de lava. La criatura es demasiado poderosa. No hay nada que puedas hacer.",
+        "opciones": []
+      }
+    ]
+  }
+}
